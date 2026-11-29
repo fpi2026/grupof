@@ -54,6 +54,13 @@ const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
       <div class="footer__brand">
         <p class="t-body-lg c-50">{s.brand}</p>
         <p class="t-caption c-200">{s.footer.description}</p>
+        {s.footer.contactInfo && (
+          <div class="footer__meta">
+            <a class="t-caption link" href={`mailto:${s.footer.contactInfo.email}`}>{s.footer.contactInfo.email}</a>
+            <a class="t-caption link" href={`tel:${s.footer.contactInfo.tel}`}>{s.footer.contactInfo.phone}</a>
+            <a class="t-caption link" href={s.footer.contactInfo.mapUrl} target="_blank" rel="noopener noreferrer">{s.footer.contactInfo.address} · {s.footer.contactInfo.hours}</a>
+          </div>
+        )}
         <Btn label={s.footer.cta.label} href={s.footer.cta.href} variant="secondary" />
       </div>
       <div class="footer__links">
@@ -175,7 +182,8 @@ const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
   .footer { background: var(--ink-950); padding-block: 40px; }
   .footer__inner { display: flex; flex-direction: column; gap: 40px; }
   .footer__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; }
-  .footer__brand { width: 300px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+  .footer__brand { width: 320px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+  .footer__meta { display: flex; flex-direction: column; gap: 6px; }
   .footer__links { flex: 1; display: flex; justify-content: flex-end; gap: 80px; }
   .footer__col { display: flex; flex-direction: column; gap: 20px; }
   .footer__col ul { display: flex; flex-direction: column; gap: 12px; }

@@ -16,10 +16,10 @@ const related = (await getCollection('blog'))
   .slice(0, 2);
 const d = post.data;
 ---
-<Base title={`${d.title} — Marby Blog`} description={`Read ${d.title} from the Marby real estate blog.`} image={d.image}>
+<Base title={`${d.title} — Bitácora El Limo`} description={`Lee ${d.title} en la bitácora de Cabañas Alpinas El Limo.`} image={d.image}>
   <article>
     <header class="ahead">
-      <nav class="crumbs" aria-label="Breadcrumb">
+      <nav class="crumbs" aria-label="Ruta de navegación">
         <a class="t-body-sm link" href="/blog">{blog.crumb}</a>
         <span class="t-body-sm c-300">/</span>
         <span class="t-body-sm c-900 crumbs__current">{d.title}</span>

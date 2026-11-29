@@ -31,7 +31,7 @@ const n = testimonials.items.length;
       <div class="reviews__progress">
         <div class="reviews__bars">
           {testimonials.items.map((_: any, i: number) => (
-            <button class:list={['reviews__bar', { 'is-active': i === 0 }]} type="button" aria-label={`Show review ${i + 1}`} data-review-bar><span></span></button>
+            <button class:list={['reviews__bar', { 'is-active': i === 0 }]} type="button" aria-label={`Ver testimonio ${i + 1}`} data-review-bar><span></span></button>
           ))}
         </div>
         <p class="reviews__count">/{n}</p>

@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/sections/PageHeader.astro';
+import AirQuality from '../components/sections/AirQuality.astro';
+import Faq from '../components/sections/Faq.astro';
+import Btn from '../components/Btn.astro';
+import { site } from '../lib/site';
+
+const { airQuality } = await site('home');
+---
+<Base
+  title="Calidad del Aire — Cabañas Alpinas El Limo | Proyecto UES y AireSV"
+  description="Conoce el proyecto de medición de calidad del aire en Cabañas Alpinas El Limo junto a la Universidad de El Salvador (UES) y AireSV. Consulta el historial en vivo de METAPANLIMOHOSTAL."
+>
+  <PageHeader
+    label={airQuality.label}
+    title={['Calidad del aire', 'en El Limo, Metapán']}
+  />
+
+  <AirQuality showDetailsLink={false} />
+
+  <section class="aq-access section">
+    <div class="container aq-access__inner">
+      <div class="aq-access__head">
+        <p class="t-caption2" data-appear>[ ACCESO AL HISTORIAL ]</p>
+        <h2 class="t-h2" data-appear style="--appear-delay:0.1s">consulta las mediciones en tiempo real</h2>
+      </div>
+      <div class="aq-access__grid">
+        <article class="aq-card" data-appear style="--appear-delay:0.15s">
+          <p class="t-caption c-500">[ 01 ]</p>
+          <h3 class="t-h4">Proyecto UES y AireSV</h3>
+          <p class="t-body-sm">
+            En colaboración con la Universidad de El Salvador (UES) y la plataforma AireSV, se realizan mediciones continuas en el área del hostal y geoparque en El Limo, registrando una calidad de aire excelente.
+          </p>
+        </article>
+        <article class="aq-card" data-appear style="--appear-delay:0.25s">
+          <p class="t-caption c-500">[ 02 ]</p>
+          <h3 class="t-h4">Consulta desde las apps de AireSV</h3>
+          <p class="t-body-sm">
+            Los visitantes e investigadores pueden monitorear el estado del aire en El Limo directamente desde las aplicaciones de AireSV o a través del enlace público de la estación.
+          </p>
+        </article>
+        <article class="aq-card aq-card--dark" data-appear style="--appear-delay:0.35s">
+          <p class="t-caption c-200">[ 03 ]</p>
+          <h3 class="t-h4 c-50">Estación METAPANLIMOHOSTAL</h3>
+          <p class="t-body-sm c-200">
+            Accede al historial completo de mediciones en línea en AireSV:
+            <br />
+            <a class="aq-link" href="https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL" target="_blank" rel="noopener noreferrer">
+              https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL
+            </a>
+          </p>
+          <Btn
+            label="Abrir historial AireSV"
+            href="https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL"
+            variant="secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          />
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Faq />
+</Base>
+
+<style>
+  .aq-access { background: var(--white); }
+  .aq-access__inner { display: flex; flex-direction: column; gap: 40px; }
+  .aq-access__head { display: flex; flex-direction: column; gap: 12px; max-width: 560px; }
+  .aq-access__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .aq-card {
+    padding: 24px;
+    border-radius: 8px;
+    background: var(--ink-50);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .aq-card--dark {
+    background: var(--ink-950);
+  }
+  .aq-link {
+    color: var(--ink-50);
+    text-decoration: underline;
+    word-break: break-all;
+  }
+  @media (max-width: 1199.98px) {
+    .aq-access__grid { grid-template-columns: 1fr; }
+  }
+</style>

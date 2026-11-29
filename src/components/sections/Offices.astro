@@ -26,7 +26,14 @@ const n = contact.offices.length;
           <div class="ocard__details">
             <p class="t-body-sm c-200 ocard__text">{o.text}</p>
             <div class="ocard__pair">
-              <div><p class="t-caption2 c-300">{contact.labels.address}</p><p class="t-body-sm c-50">{o.address[0]}<br />{o.address[1]}</p></div>
+              <div>
+                <p class="t-caption2 c-300">{contact.labels.address}</p>
+                {o.mapUrl ? (
+                  <a class="t-body-sm c-50 link" href={o.mapUrl} target="_blank" rel="noopener noreferrer">{o.address[0]}<br />{o.address[1]}</a>
+                ) : (
+                  <p class="t-body-sm c-50">{o.address[0]}<br />{o.address[1]}</p>
+                )}
+              </div>
               <div><p class="t-caption2 c-300">{contact.labels.hours}</p><div class="ocard__hours">{o.hours.map((h: string) => <p class="t-body-sm c-50">{h}</p>)}</div></div>
             </div>
             <div class="ocard__pair">
@@ -55,7 +62,7 @@ const n = contact.offices.length;
   .office__inner { position: relative; width: 100%; max-width: var(--container); padding: 20px; display: flex; align-items: center; }
   .ocard {
     width: 440px;
-    height: 500px;
+    min-height: 500px;
     padding: 20px;
     border-radius: 8px;
     overflow: hidden;

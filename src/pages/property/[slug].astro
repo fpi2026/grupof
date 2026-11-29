@@ -23,12 +23,12 @@ const rooms = (['bedroom', 'bathroom', 'kitchen', 'exterior'] as const).filter((
 const map = `https://maps.google.com/maps?q=${encodeURIComponent(d.location)}&z=15&output=embed`;
 ---
 <Base
-  title={`${d.name} — Marby Real Estate`}
-  description={`${d.name} in ${d.location}. ${d.area}, ${d.buildYear}. View full details, gallery, and schedule a private showing.`}
+  title={`${d.name} — Cabañas Alpinas El Limo`}
+  description={`${d.name} en ${d.location}. ${d.area}, ${d.buildYear}. Conoce detalles, galería y cómo reservar en Cabañas Alpinas El Limo.`}
   image={d.image}
 >
   <section class="pd">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label="Ruta de navegación">
       <a class="t-body-sm link" href="/property">{L.crumb}</a>
       <span class="t-body-sm c-300">/</span>
       <span class="t-body-sm c-900 crumbs__current">{d.name}</span>
@@ -109,7 +109,7 @@ const map = `https://maps.google.com/maps?q=${encodeURIComponent(d.location)}&z=
               <p class="t-caption2 c-300">{prop.quietList.label}</p>
               <p class="t-body-lg c-50">{prop.quietList.text}</p>
             </div>
-            <Btn label={prop.quietList.cta.label} href={prop.quietList.cta.href} variant="secondary" />
+            <Btn label={prop.quietList.cta.label} href={prop.quietList.cta.href} variant="secondary" target="_blank" rel="noopener noreferrer" />
           </div>
         </aside>
       </div>

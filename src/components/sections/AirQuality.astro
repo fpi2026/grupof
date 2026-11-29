@@ -1,0 +1,167 @@
+---
+import Btn from '../Btn.astro';
+import { site } from '../../lib/site';
+
+interface Props {
+  showDetailsLink?: boolean;
+}
+const { showDetailsLink = true } = Astro.props;
+const { airQuality } = await site('home');
+---
+<section class="air" id="calidad-del-aire" data-dark>
+  <img class="air__bg" src={airQuality.image} alt={airQuality.imageAlt} loading="lazy" />
+  <div class="air__scrim" aria-hidden="true"></div>
+  <div class="container air__inner">
+    <div class="air__head">
+      <div class="air__title">
+        <p class="t-caption2 c-200" data-appear>{airQuality.label}</p>
+        <h2 class="t-h2 c-50" data-appear style="--appear-delay:0.1s">{airQuality.title}</h2>
+      </div>
+      <div class="air__status glass" data-appear style="--appear-delay:0.2s">
+        <span class="air__dot" aria-hidden="true"></span>
+        <div class="air__status-text">
+          <p class="t-caption2 c-50">{airQuality.badge}</p>
+          <p class="t-caption c-200">Estación: {airQuality.station} · UES &amp; AireSV</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="air__body">
+      <div class="air__copy glass" data-appear style="--appear-delay:0.25s">
+        <p class="t-body-lg c-50">{airQuality.text}</p>
+        <p class="t-body-sm c-200">{airQuality.details}</p>
+        <div class="air__actions">
+          <Btn
+            label={airQuality.cta.label}
+            href={airQuality.cta.href}
+            variant="secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          />
+          {showDetailsLink && (
+            <Btn
+              label={airQuality.secondaryCta.label}
+              href={airQuality.secondaryCta.href}
+              variant="primary"
+            />
+          )}
+        </div>
+      </div>
+
+      <div class="air__partners" data-appear style="--appear-delay:0.35s">
+        {airQuality.partners.map((p: any, i: number) => (
+          <div class="air__card glass">
+            <p class="t-caption c-200">[ 0{i + 1} ]</p>
+            <h3 class="t-h5 c-50">{p.name}</h3>
+            <p class="t-body-sm c-200">{p.role}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .air {
+    position: relative;
+    overflow: clip;
+    padding-block: 80px;
+    background: var(--ink-950);
+  }
+  .air__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.48;
+  }
+  .air__scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 27, 52, 0.55) 0%, rgba(20, 27, 52, 0.78) 100%);
+  }
+  .air__inner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .air__head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .air__title {
+    flex: 1 1 0;
+    max-width: 620px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .air__status {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border-radius: 8px;
+  }
+  .air__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: #34d399;
+    box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.22);
+    flex: none;
+  }
+  .air__status-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .air__body {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+  .air__copy {
+    padding: 28px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .air__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 8px;
+  }
+  .air__partners {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .air__card {
+    flex: 1 1 0;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  @media (max-width: 1199.98px) {
+    .air { padding-block: 40px; }
+    .air__body { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 809.98px) {
+    .air__head {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .air__copy { padding: 20px; }
+  }
+</style>

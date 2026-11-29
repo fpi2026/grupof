@@ -1,0 +1,197 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/sections/PageHeader.astro';
+import Btn from '../components/Btn.astro';
+import Icon from '../components/Icon.astro';
+import Faq from '../components/sections/Faq.astro';
+import { site } from '../lib/site';
+
+const data = await site('alojamiento');
+const mapEmbed = `https://maps.google.com/maps?q=${encodeURIComponent('Cabañas Alpinas El Limo, Metapán, El Salvador')}&z=14&output=embed`;
+---
+<Base
+  title="Alojamiento en Cabañas Alpinas El Limo | Cabañas Alpinas El Limo"
+  description="Vive la tranquilidad de la naturaleza en nuestras Cabañas Alpinas en El Limo, Metapán. Cabañas completamente equipadas con cocina, refrigeradora, baño privado y cuatro camas."
+  image={data.header.image}
+>
+  <PageHeader label={data.header.label} title={data.header.title} />
+
+  <section class="aloj-hero" data-appear="mount" style="--appear-delay:0.3s">
+    <div class="container aloj-hero__inner">
+      <div class="aloj-hero__media">
+        <img src={data.header.image} alt="Cabañas Alpinas El Limo" />
+      </div>
+      <div class="aloj-hero__card">
+        <p class="t-body-lg c-900">{data.header.text}</p>
+        <div class="aloj-hero__actions">
+          <Btn label={data.header.cta.label} href={data.header.cta.href} />
+          <Btn label="Ver calidad del aire" href="/calidad-del-aire" variant="secondary" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars section">
+    <div class="container pillars__inner">
+      {data.pillars.map((item: any, i: number) => (
+        <article class="pillar" data-appear style={`--appear-delay:${0.1 + i * 0.1}s`}>
+          <img class="pillar__img" src={item.image} alt={item.title} loading="lazy" />
+          <div class="pillar__body">
+            <p class="t-caption c-500">{item.number}</p>
+            <h2 class="t-h4">{item.title}</h2>
+            <p class="t-body-sm">{item.text}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  {data.gallery && (
+    <section class="aloj-gallery section">
+      <div class="container aloj-gallery__inner">
+        <div class="aloj-gallery__head">
+          <p class="t-caption2" data-appear>[ GALERÍA DEL COMPLEJO ]</p>
+          <h2 class="t-h2" data-appear style="--appear-delay:0.1s">espacios para compartir</h2>
+        </div>
+        <div class="aloj-gallery__grid">
+          {data.gallery.map((g: any, i: number) => (
+            <div class="aloj-gallery__item" data-appear style={`--appear-delay:${0.1 + i * 0.08}s`}>
+              <img src={g.src} alt={g.alt} loading="lazy" />
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="stay-cta" data-dark>
+    <img class="stay-cta__bg" src={data.booking.image} alt="" loading="lazy" />
+    <div class="stay-cta__scrim" aria-hidden="true"></div>
+    <div class="container stay-cta__inner">
+      <div class="stay-cta__box glass" data-appear>
+        <p class="t-caption2 c-200">{data.booking.label}</p>
+        <h2 class="t-h2 c-50">{data.booking.title}</h2>
+        <p class="t-body c-200">{data.booking.text}</p>
+        <Btn label={data.booking.cta.label} href={data.booking.cta.href} variant="secondary" />
+      </div>
+    </div>
+  </section>
+
+  <section class="loc section">
+    <div class="container loc__inner">
+      <div class="loc__info" data-appear>
+        <p class="t-caption2">{data.location.label}</p>
+        <h2 class="t-h2">{data.location.title}</h2>
+        <p class="t-body-sm">{data.location.text}</p>
+        <dl class="loc__list">
+          <div class="loc__row">
+            <dt class="t-caption2">{data.location.addressLabel}</dt>
+            <dd class="t-body-sm c-900">
+              <a class="link" href={data.location.mapUrl} target="_blank" rel="noopener noreferrer">
+                <Icon name="pin" size={14} /> {data.location.address}
+              </a>
+            </dd>
+          </div>
+          <div class="loc__row">
+            <dt class="t-caption2">{data.location.hoursLabel}</dt>
+            <dd class="t-body-sm c-900">{data.location.hours}</dd>
+          </div>
+          <div class="loc__row">
+            <dt class="t-caption2">{data.location.phoneLabel}</dt>
+            <dd class="t-body-sm c-900"><a href={`tel:${data.location.phone.replace(/[^+\d]/g, '')}`}>{data.location.phone}</a></dd>
+          </div>
+          <div class="loc__row">
+            <dt class="t-caption2">{data.location.emailLabel}</dt>
+            <dd class="t-body-sm c-900"><a href={`mailto:${data.location.email}`}>{data.location.email}</a></dd>
+          </div>
+        </dl>
+      </div>
+      <div class="loc__map-wrap" data-appear style="--appear-delay:0.15s">
+        <iframe
+          class="loc__map"
+          src={mapEmbed}
+          title="Ubicación de Cabañas Alpinas El Limo"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <Faq set="property" />
+</Base>
+
+<style>
+  .aloj-hero { padding-bottom: 40px; }
+  .aloj-hero__inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; align-items: stretch; }
+  .aloj-hero__media { border-radius: 8px; overflow: clip; min-height: 360px; }
+  .aloj-hero__media img { width: 100%; height: 100%; object-fit: cover; }
+  .aloj-hero__card {
+    padding: 28px;
+    border-radius: 8px;
+    background: var(--ink-50);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .aloj-hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  .pillars { background: var(--white); }
+  .pillars__inner { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .pillar {
+    border-radius: 8px;
+    background: var(--ink-50);
+    overflow: clip;
+    display: flex;
+    flex-direction: column;
+  }
+  .pillar__img { width: 100%; height: 240px; object-fit: cover; }
+  .pillar__body { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+
+  .aloj-gallery { background: var(--ink-50); }
+  .aloj-gallery__inner { display: flex; flex-direction: column; gap: 28px; }
+  .aloj-gallery__head { display: flex; flex-direction: column; gap: 10px; }
+  .aloj-gallery__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .aloj-gallery__item { border-radius: 8px; overflow: clip; height: 260px; }
+  .aloj-gallery__item img { width: 100%; height: 100%; object-fit: cover; }
+
+  .stay-cta { position: relative; overflow: clip; padding-block: 80px; min-height: 460px; display: flex; align-items: center; }
+  .stay-cta__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .stay-cta__scrim { position: absolute; inset: 0; background: rgba(20, 27, 52, 0.52); }
+  .stay-cta__inner { position: relative; }
+  .stay-cta__box {
+    max-width: 560px;
+    padding: 28px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .loc { background: var(--white); }
+  .loc__inner { display: grid; grid-template-columns: 1fr 1.15fr; gap: 28px; align-items: stretch; }
+  .loc__info { display: flex; flex-direction: column; gap: 16px; }
+  .loc__list { margin: 8px 0 0; display: flex; flex-direction: column; }
+  .loc__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    box-shadow: inset 0 -1px 0 var(--ink-200);
+  }
+  .loc__row dd { margin: 0; text-align: right; }
+  .loc__row dd a { display: inline-flex; align-items: center; gap: 6px; }
+  .loc__map-wrap { min-height: 360px; border-radius: 8px; overflow: clip; }
+  .loc__map { width: 100%; height: 100%; min-height: 360px; border: 0; }
+
+  @media (max-width: 1199.98px) {
+    .aloj-hero__inner, .pillars__inner, .loc__inner { grid-template-columns: 1fr; }
+    .aloj-gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 809.98px) {
+    .aloj-gallery__grid { grid-template-columns: 1fr; }
+  }
+</style>

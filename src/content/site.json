@@ -1,450 +1,597 @@
 [
   {
     "id": "settings",
-    "brand": "marby",
-    "tagline": "Boutique residential brokerage",
+    "brand": "Cabañas Alpinas El Limo",
+    "tagline": "Geoparque y Alojamiento · Turismo Rural",
     "consultation": {
-      "label": "Get a consultation",
-      "href": "/contact"
+      "label": "Reservar ahora",
+      "href": "tel:+50375683400"
     },
     "menu": [
       {
-        "label": "HOME",
+        "label": "INICIO",
         "href": "/"
       },
       {
-        "label": "ABOUT US",
-        "href": "/about-us"
+        "label": "ALOJAMIENTO",
+        "href": "/alojamiento"
       },
       {
-        "label": "PROPERTIES",
+        "label": "CALIDAD DEL AIRE",
+        "href": "/calidad-del-aire"
+      },
+      {
+        "label": "EXPERIENCIAS",
         "href": "/property"
+      },
+      {
+        "label": "GEOPARQUE",
+        "href": "/about-us"
       },
       {
         "label": "BLOG",
         "href": "/blog"
       },
       {
-        "label": "CONTACT",
+        "label": "CONTACTO",
         "href": "/contact"
       }
     ],
     "socials": [
       {
-        "label": "Twitter [ x ]",
-        "footerLabel": "Twitter [X]",
-        "href": "https://x.com"
+        "label": "Instagram @geoparquelimo",
+        "footerLabel": "Instagram",
+        "href": "https://www.instagram.com/geoparquelimo/"
       },
       {
-        "label": "Threads",
-        "footerLabel": "Threads",
-        "href": "https://www.threads.com"
+        "label": "Facebook Cascada El Limo",
+        "footerLabel": "Facebook",
+        "href": "https://www.facebook.com/cascada.limo/?locale=es_LA"
       },
       {
-        "label": "Linkedin",
-        "footerLabel": "LinkedIn",
-        "href": "https://www.linkedin.com"
+        "label": "AireSV · Estación El Limo",
+        "footerLabel": "AireSV Historial",
+        "href": "https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL"
       }
     ],
     "footer": {
-      "description": "A boutique brokerage founded in 2009, representing buyers and sellers of exceptional properties.",
+      "description": "Descubre la riqueza natural en nuestro geoparque. Museo geológico, alojamiento alpino y gastronomía en El Limo, Metapán.",
+      "contactInfo": {
+        "email": "geoparquelimo@gmail.com",
+        "phone": "+503 7568 3400",
+        "tel": "+50375683400",
+        "address": "Cabañas Alpinas El Limo, El Limo",
+        "hours": "7:00 AM - 7:00 PM",
+        "mapUrl": "https://maps.app.goo.gl/6P1nP23CWx3Q9qwW6"
+      },
       "cta": {
-        "label": "Contact us",
-        "href": "/contact"
+        "label": "Llamar +503 7568 3400",
+        "href": "tel:+50375683400"
       },
       "columns": [
         {
-          "title": "Quick links",
+          "title": "Experiencia",
           "links": [
             {
-              "label": "About",
-              "href": "/about-us"
+              "label": "Inicio",
+              "href": "/"
             },
             {
-              "label": "Properties",
+              "label": "Alojamiento",
+              "href": "/alojamiento"
+            },
+            {
+              "label": "Calidad del Aire",
+              "href": "/calidad-del-aire"
+            },
+            {
+              "label": "Experiencias y Cabañas",
               "href": "/property"
-            },
-            {
-              "label": "Contact",
-              "href": "/contact"
             }
           ]
         },
         {
-          "title": "Quick links",
+          "title": "Geoparque",
           "links": [
+            {
+              "label": "Nosotros",
+              "href": "/about-us"
+            },
             {
               "label": "Blog",
               "href": "/blog"
             },
             {
-              "label": "404",
-              "href": "/404"
+              "label": "Contacto y Ubicación",
+              "href": "/contact"
             }
           ]
         }
       ],
       "legal": {
-        "label": "Terms & Conditions",
+        "label": "Términos y Condiciones",
         "href": "/terms-conditions"
       },
-      "copyright": "© 2026 Marby. All rights reserved.",
-      "socialTitle": "Keep in touch"
+      "copyright": "© 2026 Cabañas Alpinas El Limo · Turismo rural. Todos los derechos reservados.",
+      "socialTitle": "Conecta con nosotros"
     },
     "contact": {
-      "label": "[ CONTACT]",
-      "title": "find a home worth keeping",
-      "text": "No questionnaires. No automated funnels. A first conversation with a partner, at no cost and no obligation.",
-      "image": "/assets/site/tYCb9XTbk5zfiJN56V1w0PshME.webp",
-      "submit": "Send message",
+      "label": "[ RESERVA ]",
+      "title": "programa esta emocionante aventura",
+      "text": "Descubre el Geoparque en Cabañas Alpinas El Limo, un museo geológico que ofrece una experiencia inmersiva, alojamiento alpino y gastronomía local en Metapán.",
+      "image": "/assets/limo/exterior-cabanas-1.jpg",
+      "submit": "Enviar consulta ahora",
       "fields": {
-        "name": "Name",
-        "email": "Email",
-        "message": "Your message",
-        "success": "Thank you",
-        "error": "Something went wrong"
+        "name": "Tu nombre completo",
+        "email": "Tu correo electrónico*",
+        "message": "Mensaje o consulta*",
+        "success": "¡Solicitud enviada!",
+        "error": "Ocurrió un error al enviar"
       }
     }
   },
   {
     "id": "home",
     "hero": {
-      "title": "marby",
-      "text": "Half of what we sell never reaches a public listing. A discreet residential brokerage representing buyers and sellers in New York, San Francisco, and London — by introduction since 2009.",
-      "video": "/assets/hero.mp4",
-      "poster": "/assets/site/TBN2T3SDKf7U2Zk9enRTbFXuNo.webp"
+      "title": "el limo",
+      "text": "Cabañas Alpinas El Limo — Geoparque, museo geológico, gastronomía y alojamiento en plena naturaleza en Metapán, Reserva de la Biosfera Fraternidad Trinacional.",
+      "video": "",
+      "poster": "/assets/limo/exterior-cabanas-1.jpg"
     },
     "about": {
-      "label": "[ ABOUT US]",
-      "image": "/assets/site/zoANF4gCl0veXWAJdOn0FvSQRJE.webp",
-      "imageAlt": "Editorial real estate image used on the homepage",
-      "title": "seventeen years, compounding quietly",
-      "text": "Marby was founded in 2009 with a quiet conviction that residential real estate had become too quick, too transactional, and too uniform. In our first year we represented eleven clients. In our most recent we represented forty-three. The work has grown only at the pace at which we could keep it considered.",
+      "label": "[ ALOJAMIENTO Y GEOPARQUE ]",
+      "image": "/assets/limo/cabana2-exterior.jpg",
+      "imageAlt": "Vista exterior de Cabañas Alpinas El Limo rodeadas de montaña",
+      "title": "encanto alpino y riqueza natural",
+      "text": "Combina el encanto alpino con todas las comodidades modernas. Con capacidad para 5 adultos, es ideal para familias o pequeños grupos de amigos que deseen desconectarse y disfrutar de la serenidad del entorno. Además, su ubicación permite fácil acceso tanto para vehículos sedán como microbuses, lo que la hace conveniente para cualquier tipo de viajero.",
       "cta": {
-        "label": "Read our story",
-        "href": "/about-us"
+        "label": "Ver alojamiento",
+        "href": "/alojamiento"
       },
       "stats": [
         {
-          "label": "Advisors & specialists",
-          "value": "70+",
+          "label": "Capacidad por cabaña",
+          "value": "5 adultos",
           "index": "[01]"
         },
         {
-          "label": "Properties represented",
-          "value": "300+",
+          "label": "Fósiles del Cretácico superior",
+          "value": "150M+ años",
           "index": "[02]"
         },
         {
-          "label": "Clients represented",
-          "value": "1450+",
+          "label": "Calidad del aire monitoreada",
+          "value": "Excelente",
           "index": "[03]"
         }
       ]
     },
     "services": {
-      "label": "[ SERVICES ]",
-      "title": "what we do",
+      "label": "[ SERVICIOS ESPECIALES ]",
+      "title": "experiencias en el geoparque",
       "items": [
         {
           "counter": "/1",
-          "label": "Property [ 01 ]",
-          "title": "buying",
-          "image": "/assets/site/qH5xVjb1S38d5caXLweD8Cz3ss.webp",
-          "text": "Buyer representation for clients acquiring a primary residence, a pied-à-terre, or a long-considered second home. We work to a brief — not a budget — and we are content to wait.",
-          "button": "for buyers",
+          "label": "Aventura [ 01 ]",
+          "title": "caminata al bosque nebuloso",
+          "image": "/assets/limo/exterior-cabanas-3.jpg",
+          "text": "Actividad opcional de dos días que incluye un ascenso de 7 horas. Explora un ecosistema mágico envuelto en niebla, hogar de flora y fauna endémica dentro del corredor biológico que conecta Guatemala, Honduras y El Salvador, parte de la Reserva de la Biosfera Fraternidad Trinacional.",
+          "button": "Pregunta por las opciones",
           "href": "/contact"
         },
         {
           "counter": "/2",
-          "label": "Property [ 02 ]",
-          "title": "selling",
-          "image": "/assets/site/SipSQ6yub533CYugujIVuOQgNg.webp",
-          "text": "A sale conducted like a piece of editorial — photographed, written, and shown to the right people. We market least, and tend to sell closest to asking price.",
-          "button": "for sellers",
+          "label": "Aventura [ 02 ]",
+          "title": "rapel en cascadas",
+          "image": "/assets/limo/cascada.jpg",
+          "text": "Desciende las imponentes paredes de roca, sintiendo la adrenalina mientras te acercas al agua. Una experiencia guiada pensada para reconectar con las cascadas y paisajes majestuosos de El Limo.",
+          "button": "Reservar aventura",
           "href": "/contact"
         },
         {
           "counter": "/3",
-          "label": "Property [ 03 ]",
-          "title": "management",
-          "image": "/assets/site/Yr2OlgPcPFVFicsRXPwO8x7NIzo.webp",
-          "text": "For clients with homes they live in part of the year — or rent only to people they would have over for dinner. We treat every property as if it were our own address.",
-          "button": "for owners",
-          "href": "/contact"
+          "label": "Cultura y Ciencia [ 03 ]",
+          "title": "visita al museo geológico",
+          "image": "/assets/limo/area-arqueologica.jpg",
+          "text": "Explora la rica historia geológica de Metapán en el museo de Parque Geoturístico El Limo. Admira fósiles que datan de más de 150 millones de años, del Cretácico superior: un proyecto apasionado de los propietarios inspirado en un viaje a Israel al reconocer el valor de los fósiles de su propia tierra.",
+          "button": "Explorar museo",
+          "href": "/property/museo-geologico-el-limo"
         }
       ]
     },
     "listings": {
-      "label": "[ PROJECTS ]",
-      "title": "featured listings",
+      "label": "[ ALOJAMIENTO Y RUTAS ]",
+      "title": "espacios y experiencias",
       "cta": {
-        "label": "view more",
+        "label": "Ver todos",
         "href": "/property"
       },
       "count": 4
     },
+    "airQuality": {
+      "label": "[ CALIDAD DEL AIRE ]",
+      "title": "aire puro verificado científicamente",
+      "badge": "Calidad de aire excelente",
+      "station": "METAPANLIMOHOSTAL",
+      "text": "Cabañas Alpinas El Limo forma parte de un proyecto conjunto de monitoreo ambiental con la Universidad de El Salvador (UES) y AireSV, donde se realizan mediciones continuas que confirman una calidad de aire excelente en nuestro entorno natural de montaña.",
+      "details": "Puedes consultar las mediciones y el historial de calidad del aire directamente desde las aplicaciones de AireSV o accediendo al registro en línea de nuestra estación en El Limo, Metapán.",
+      "partners": [
+        {
+          "name": "Universidad de El Salvador (UES)",
+          "role": "Proyecto de investigación y monitoreo ambiental"
+        },
+        {
+          "name": "AireSV",
+          "role": "Red de medición y visualización en tiempo real vía app y web"
+        },
+        {
+          "name": "Estación METAPANLIMOHOSTAL",
+          "role": "Registro histórico público con calidad de aire excelente"
+        }
+      ],
+      "cta": {
+        "label": "Ver historial en AireSV",
+        "href": "https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL"
+      },
+      "secondaryCta": {
+        "label": "Más detalles del proyecto",
+        "href": "/calidad-del-aire"
+      },
+      "image": "/assets/limo/cabana-exterior-3.jpg",
+      "imageAlt": "Cabañas Alpinas El Limo rodeadas de bosque con aire puro en Metapán"
+    },
     "testimonials": {
-      "label": "[ Testimonials ]",
+      "label": "[ EXPERIENCIAS DE VISITANTES ]",
       "items": [
         {
-          "quote": "\"We'd been searching for the right property in Greenwich for almost two years. Marby came in, understood exactly what we were looking for, and within six weeks we were under contract on something better than we'd imagined.\"",
-          "name": "Daniel Forsythe",
-          "location": "East Side, LA",
+          "quote": "\"Un refugio increíble en Metapán. Las cabañas tienen cocina, refrigeradora, baño privado y cuatro camas súper cómodas, y pudimos llegar sin problema en vehículo sedán.\"",
+          "name": "Familia Hernández",
+          "location": "San Salvador · Cabañas Alpinas",
           "images": [
-            "/assets/site/dRuT2rBloAdrDAI6wQBcOmUAOI.webp",
-            "/assets/site/Zm4CCMAvJ2mRuZKcZYZIYVWrLg.webp",
-            "/assets/site/I9Fuu1jJsIscYQXIK7vu7gNijs.webp"
+            "/assets/limo/familia-reunida.jpg",
+            "/assets/limo/area-comedor.jpg",
+            "/assets/limo/cabana-toma-1.jpg"
           ]
         },
         {
-          "quote": "\"Sold our townhouse in the West Village through Marby after a recommendation from a friend. The editorial presentation they put together was stunning — professional photography, a proper campaign. We got three offers above asking in the first week.\"",
-          "name": "Emily Smith",
-          "location": "New York, NY",
+          "quote": "\"El Museo Geológico con fósiles de más de 150 millones de años nos dejó fascinados, y disfrutar el área de vinos junto a los senderos con aire purísimo fue inolvidable.\"",
+          "name": "Carlos y Sofía Mendoza",
+          "location": "Santa Ana · Geoparque El Limo",
           "images": [
-            "/assets/site/dRuT2rBloAdrDAI6wQBcOmUAOI.webp",
-            "/assets/site/xtXfHVniXm6zJem4TQBrQJvEqI.webp",
-            "/assets/site/leouEp3HBZFGWCZo5Hkf0G6VI.webp"
+            "/assets/limo/zona-arqueologica-4.jpg",
+            "/assets/limo/area-vinos.jpg",
+            "/assets/limo/zona-arqueologica-1.jpg"
           ]
         },
         {
-          "quote": "\"We've worked with a lot of property managers over the years across our portfolio. Marby's management team is in a different league — proactive, transparent, and genuinely invested in the assets. Seventeen years of experience shows in how they operate day to day.\"",
-          "name": "Marcus & Lena Beaumont",
-          "location": "Holland Park, London",
+          "quote": "\"Subir al bosque nebuloso, compartir en familia y degustar la gastronomía local y repostería artesanal en la montaña no tiene precio.\"",
+          "name": "Grupo Exploradores Trinacional",
+          "location": "Metapán · Bosque Nebuloso",
           "images": [
-            "/assets/site/xlb4YKaKhbeBkSUICa4Go9Nou4.webp",
-            "/assets/site/e3kgoVcf2GpLpcafviXykPDHr4.webp",
-            "/assets/site/8YFM45QURTBAaKLBoUiyVRtPhs.webp"
+            "/assets/limo/plato-comida-2.jpg",
+            "/assets/limo/familia-reunida-2.jpg",
+            "/assets/limo/muffins.jpg"
           ]
         }
       ]
     },
     "features": {
-      "label": "[ FEATURES]",
-      "title": "we never compromise on",
-      "text": "Not bigger marketing or louder promises. Six small commitments, kept every time.",
+      "label": "[ COMODIDADES Y ENTORNO ]",
+      "title": "todo pensado para tu estancia",
+      "text": "Naturaleza, confort moderno, gastronomía regional, energía solar y aventura segura en el corazón de El Limo.",
       "cta": {
-        "label": "contact us",
-        "href": "/contact"
+        "label": "Reservar estadía",
+        "href": "/alojamiento"
       },
-      "image": "/assets/site/FErs8IfWxpBcZKQWKJBGw7lGfc.webp",
+      "image": "/assets/limo/area-vinos-2.jpg",
       "items": [
         {
-          "title": "a small book",
+          "title": "capacidad para 5 adultos",
           "number": "[ 01 ]",
-          "text": "Each advisor carries six to ten mandates — not sixty. The difference shows in everything from a returned call to a closing."
+          "text": "Ideal para familias, retiros románticos o pequeños grupos de amigos que buscan desconectarse en la serenidad de la montaña."
         },
         {
-          "title": "off-market access",
+          "title": "totalmente equipadas",
           "number": "[ 02 ]",
-          "text": "Roughly half of what changes hands at Marby never reaches a public portal. Discretion is not a feature — it is the practice."
+          "text": "Cada cabaña dispone de cocina, refrigeradora, baño privado y cuatro camas con interiores confortables inspirados en el entorno."
         },
         {
-          "title": "editorial presentation",
+          "title": "fácil acceso vehicular",
           "number": "[ 03 ]",
-          "text": "In-house photography, architectural floor plans, and copy written by people who have done it before. We market homes the way magazines used to."
+          "text": "Ubicación práctica con acceso cómodo tanto para vehículos sedán como para microbuses, a minutos de las atracciones del parque."
         },
         {
-          "title": "market intelligence",
+          "title": "baños de bosque y recreación",
           "number": "[ 04 ]",
-          "text": "Quarterly briefings on the markets that matter to you — written, not generated. We track what sold, why, and what it tells us."
+          "text": "Senderos de bosque, áreas familiares, cancha deportiva y actividades recreativas para sumergirse en la naturaleza."
         },
         {
-          "title": "legal & financial coordination",
+          "title": "gastronomía local y área de vinos",
           "number": "[ 05 ]",
-          "text": "We work alongside your counsel and bankers — or introduce ours. Closings handled with the seriousness they deserve."
+          "text": "Disfruta de comedor campestre, platillos locales, repostería y área de vinos que celebran la riqueza de nuestra región."
         },
         {
-          "title": "post-close concierge",
+          "title": "energía limpia y aire excelente",
           "number": "[ 06 ]",
-          "text": "Architects, contractors, conservators, gardeners — the relationships that make moving in feel less like moving. Yours for the first year."
+          "text": "Compromiso ambiental con paneles solares y monitoreo continuo de calidad del aire junto a la Universidad de El Salvador y AireSV."
         }
       ]
     }
   },
   {
+    "id": "alojamiento",
+    "header": {
+      "label": "[ ALOJAMIENTO EN EL LIMO ]",
+      "title": "vive la tranquilidad de la naturaleza",
+      "text": "Vive una experiencia inolvidable en nuestras Cabañas Alpinas, un espacio donde la naturaleza, la comodidad y la autenticidad se encuentran. Ya sea que busques un retiro romántico, una aventura en familia o una escapada con amigos, nuestras cabañas están listas para recibirte y ofrecerte una estancia única.",
+      "image": "/assets/limo/cabana-exterior-3.jpg",
+      "cta": {
+        "label": "Reservar por teléfono",
+        "href": "tel:+50375683400"
+      }
+    },
+    "pillars": [
+      {
+        "number": "[ 01 ]",
+        "title": "Senderos que Conectan con la Naturaleza",
+        "text": "Nuestros senderos de bosque no solo te invitan a caminar, sino a sumergirte completamente en la naturaleza. Con la técnica de baños de bosque integrada en la experiencia, cada paso te lleva a una conexión más profunda y revitalizante con el entorno.",
+        "image": "/assets/limo/actividad-recreativa-2.jpg"
+      },
+      {
+        "number": "[ 02 ]",
+        "title": "Cabaña Completamente Equipada",
+        "text": "Cada cabaña está completamente equipada para ofrecer todas las comodidades necesarias durante la estancia. Disponen de cocina, refrigeradora, baño privado y cuatro camas, lo que las hace ideales tanto para familias como para grupos de amigos. Además, los interiores están diseñados para maximizar el confort, con muebles cómodos y detalles decorativos que reflejan el entorno natural que rodea el parque.",
+        "image": "/assets/limo/segunda-planta-cabana-2.jpg"
+      },
+      {
+        "number": "[ 03 ]",
+        "title": "Accesibilidad y Gastronomía",
+        "text": "Las Cabañas Alpinas ofrecen un acceso conveniente tanto para vehículos sedán como para microbuses, lo que las convierte en una opción práctica para cualquier tipo de viajero. Además, nuestro comedor y áreas sociales te permiten disfrutar de la gastronomía local a minutos de todas las maravillas de El Limo.",
+        "image": "/assets/limo/area-comedor.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/limo/cabana2-exterior.jpg",
+        "alt": "Exterior de la segunda cabaña alpina en El Limo"
+      },
+      {
+        "src": "/assets/limo/area-vinos.jpg",
+        "alt": "Área de vinos y convivencia en Cabañas Alpinas El Limo"
+      },
+      {
+        "src": "/assets/limo/muffins-2.jpg",
+        "alt": "Repostería artesanal servida en El Limo"
+      },
+      {
+        "src": "/assets/limo/toma-cancha-futbol.jpg",
+        "alt": "Zona recreativa y cancha de fútbol en El Limo"
+      }
+    ],
+    "booking": {
+      "label": "[ RESERVA TU ESTANCIA ]",
+      "title": "disfruta una experiencia inmersiva",
+      "text": "Disfruta de una experiencia inmersiva en nuestro geoparque con alojamiento y gastronomía excepcional.",
+      "cta": {
+        "label": "Reservar (+503 7568 3400)",
+        "href": "tel:+50375683400"
+      },
+      "image": "/assets/limo/familia-reunida.jpg"
+    },
+    "location": {
+      "label": "[ UBICACIÓN IDEAL ]",
+      "title": "en el corazón de El Limo, Metapán",
+      "text": "Nuestras Cabañas Alpinas son el refugio perfecto para quienes buscan una experiencia única de alojamiento en plena naturaleza, sin renunciar a las comodidades modernas.",
+      "addressLabel": "Dirección",
+      "address": "Cabañas Alpinas El Limo, El Limo",
+      "mapUrl": "https://maps.app.goo.gl/6P1nP23CWx3Q9qwW6",
+      "hoursLabel": "Horario",
+      "hours": "7:00 AM - 7:00 PM",
+      "phoneLabel": "Teléfono y Reservas",
+      "phone": "+503 7568 3400",
+      "emailLabel": "Correo electrónico",
+      "email": "geoparquelimo@gmail.com"
+    }
+  },
+  {
     "id": "team",
-    "label": "[ OUR TEAM ]",
-    "title": "the people behind the practice",
-    "text": "Seventy advisors across New York, San Francisco, and London. Architects, designers, lawyers, and a few former editors — the kind of people you might already know.",
-    "image": "/assets/site/laXYmGdVaPFZVOlbKI4tm95cM4.webp",
+    "label": "[ GEOPARQUE Y ACTIVIDADES ]",
+    "title": "lo que hace único a El Limo",
+    "text": "Desde fósiles marinos de hace más de 150 millones de años hasta cabañas alpinas, gastronomía regional, energía solar, cascadas para rapel y aire puro monitoreado con la UES.",
+    "image": "/assets/limo/panoramica-area-familiar.jpg",
     "members": [
       {
         "number": "[01]",
-        "name": "Theo Marchetti",
-        "post": "partner",
-        "city": "San Francisco",
-        "image": "/assets/site/nTvLN3RvxKgupZN1BenkRf4j5c.webp",
-        "alt": "Theo Marchetti, partner at Marby, San Francisco"
+        "name": "Cabañas Alpinas",
+        "post": "Capacidad 5 adultos · 4 camas",
+        "city": "El Limo, Metapán",
+        "image": "/assets/limo/cabana-toma-2.jpg",
+        "alt": "Cabañas Alpinas en El Limo"
       },
       {
         "number": "[02]",
-        "name": "Imogen Hart",
-        "post": "senior advisor",
-        "city": "London",
-        "image": "/assets/site/WxSMsPHdbTFpWCoaYQwqSzSrkgU.webp",
-        "alt": "Imogen Hart, senior advisor at Marby, London"
+        "name": "Zona Arqueológica",
+        "post": "Fósiles del Cretácico superior",
+        "city": "Parque Geoturístico El Limo",
+        "image": "/assets/limo/zona-arqueologica-2.jpg",
+        "alt": "Zona arqueológica y geológica en El Limo"
       },
       {
         "number": "[03]",
-        "name": "Julian Okafor",
-        "post": "advisor",
-        "city": "New York",
-        "image": "/assets/site/0sI5VagrmB1EzuiksRgzRaUAGuw.webp",
-        "alt": "Julian Okafor, advisor at Marby, New York"
+        "name": "Gastronomía Local",
+        "post": "Comedor, vinos y repostería",
+        "city": "El Limo, Metapán",
+        "image": "/assets/limo/plato-comida.jpg",
+        "alt": "Platillos locales en Cabañas Alpinas El Limo"
       },
       {
         "number": "[04]",
-        "name": "Sasha Reinhardt",
-        "post": "head of off-market",
-        "city": "New York",
-        "image": "/assets/site/n8URjE2xYKhSYFVM96y1lgUJwLQ.webp",
-        "alt": "Sasha Reinhardt, head of off-market at Marby, New York"
+        "name": "Rapel en Cascadas",
+        "post": "Descenso en paredes de roca",
+        "city": "Cascada El Limo",
+        "image": "/assets/limo/cascada.jpg",
+        "alt": "Cascada para rapel en El Limo"
       },
       {
         "number": "[05]",
-        "name": "Henry Tant",
-        "post": "senior advisor",
-        "city": "San Francisco",
-        "image": "/assets/site/I7A3AdDy2L9N4RMQXRxk5g1y2IQ.webp",
-        "alt": "Henry Tant, senior advisor at Marby, San Francisco"
+        "name": "Monitoreo AireSV",
+        "post": "Proyecto UES · Energía solar",
+        "city": "METAPANLIMOHOSTAL",
+        "image": "/assets/limo/paneles-solares.jpg",
+        "alt": "Paneles solares y sostenibilidad en El Limo"
+      },
+      {
+        "number": "[06]",
+        "name": "Recreación al Aire Libre",
+        "post": "Senderos, baños de bosque y juegos",
+        "city": "Área familiar",
+        "image": "/assets/limo/actividad-recreativa.jpg",
+        "alt": "Actividad recreativa en El Limo"
+      },
+      {
+        "number": "[07]",
+        "name": "Cancha y Espacios Verdes",
+        "post": "Convivencia para grupos y familias",
+        "city": "El Limo, Metapán",
+        "image": "/assets/limo/toma-cancha-futbol.jpg",
+        "alt": "Cancha deportiva y áreas verdes en El Limo"
       }
     ]
   },
   {
     "id": "faq",
-    "label": "[ FAQ ]",
-    "title": "questions & answers",
-    "text": "The questions we are asked most often, answered honestly. If yours isn't here, write directly to the partners — we read every note.",
+    "label": "[ PREGUNTAS FRECUENTES ]",
+    "title": "dudas comunes",
+    "text": "Resolvemos tus preguntas sobre nuestras cabañas, rutas por el bosque nebuloso, el museo geológico y el monitoreo de calidad del aire.",
     "cta": {
-      "label": "Get in touch",
+      "label": "Contáctanos",
       "href": "/contact"
     },
-    "image": "/assets/site/dnwWNzhzNWipdpEpwMtD9ZMqZg.webp",
-    "imageAlt": "Editorial real estate image used on the homepage",
+    "image": "/assets/limo/exterior-cabanas-2.jpg",
+    "imageAlt": "Cabañas Alpinas El Limo entre vegetación de montaña",
     "general": [
       {
-        "q": "what does the buying process at Marby look like?",
-        "a": "It starts with a 30-minute conversation—no questionnaire, no obligation. Your advisor curates listings, arranges viewings, and guides you through every step to closing. Median engagement: 11 months."
+        "q": "¿Cuántas personas caben y qué incluye cada cabaña?",
+        "a": "Cada cabaña tiene capacidad para 5 adultos y está completamente equipada con cocina, refrigeradora, baño privado y cuatro camas, además de muebles cómodos y detalles que reflejan el entorno natural."
       },
       {
-        "q": "how quickly can you sell a property?",
-        "a": "It starts with a 30-minute conversation—no questionnaire, no obligation. Your advisor curates listings, arranges viewings, and guides you through every step to closing. Median engagement: 11 months."
+        "q": "¿Se puede llegar en vehículo sedán o microbús?",
+        "a": "Sí. La ubicación de las Cabañas Alpinas ofrece fácil acceso tanto para vehículos sedán como para microbuses, a pocos minutos de las principales atracciones del parque."
       },
       {
-        "q": "do you handle rental management?",
-        "a": "It starts with a 30-minute conversation—no questionnaire, no obligation. Your advisor curates listings, arranges viewings, and guides you through every step to closing. Median engagement: 11 months."
+        "q": "¿Qué ofrece el Museo Geológico de El Limo?",
+        "a": "En el museo del Parque Geoturístico El Limo puedes admirar fósiles de más de 150 millones de años pertenecientes al Cretácico superior, un proyecto inspirado por un viaje a Israel al reconocer el valor de los fósiles hallados en nuestra tierra."
       },
       {
-        "q": "how often are listings updated?",
-        "a": "It starts with a 30-minute conversation—no questionnaire, no obligation. Your advisor curates listings, arranges viewings, and guides you through every step to closing. Median engagement: 11 months."
+        "q": "¿Cómo es la caminata al Bosque Nebuloso y el rapel?",
+        "a": "La caminata al Bosque Nebuloso es una actividad opcional de dos días con ascenso de 7 horas dentro del corredor de la Reserva de la Biosfera Fraternidad Trinacional. También ofrecemos rapel guiado por paredes de roca junto a las cascadas."
       },
       {
-        "q": "do you work with first-time buyers?",
-        "a": "It starts with a 30-minute conversation—no questionnaire, no obligation. Your advisor curates listings, arranges viewings, and guides you through every step to closing. Median engagement: 11 months."
+        "q": "¿Cómo funciona el proyecto de Calidad del Aire?",
+        "a": "Contamos con un proyecto conjunto con la Universidad de El Salvador (UES) y AireSV donde se toman mediciones continuas que demuestran una calidad de aire excelente. Puedes consultarlas en la app de AireSV o en https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL."
       }
     ],
     "property": [
       {
-        "q": "do you represent both buyers and sellers?",
-        "a": "Yes, we work with both sides of the transaction. Our approach is the same regardless — honest counsel, no pressure, and representation that puts your interests first."
+        "q": "¿Cuál es el horario de atención y cómo reservo?",
+        "a": "Nuestro horario de atención es de 7:00 AM a 7:00 PM. Puedes reservar llamando al +503 7568 3400 o escribiendo a geoparquelimo@gmail.com."
       },
       {
-        "q": "what types of properties do you specialize in?",
-        "a": "We focus on residential properties in the premium segment — single-family homes, townhouses, and curated multi-unit buildings. Each listing we take on is one we'd genuinely stand behind."
+        "q": "¿Qué incluyen los senderos y baños de bosque?",
+        "a": "Nuestros senderos de bosque integran la técnica de baños de bosque para caminar sin prisa y conectar profundamente con la flora, fauna y el aire puro del entorno."
       },
       {
-        "q": "can I see a property before it officially hits the market?",
-        "a": "Often, yes. A significant portion of our transactions happen off-market. If you're registered with us, you'll hear about relevant opportunities before they're publicly listed."
+        "q": "¿Tienen servicio de gastronomía en el geoparque?",
+        "a": "Sí, contamos con comedor, área de vinos y gastronomía local pensada para celebrar la riqueza natural y los sabores de nuestra región durante tu estancia."
       },
       {
-        "q": "what makes Marby different from a large brokerage?",
-        "a": "Scale works against intimacy. At Marby, every client works directly with a partner — not an associate, not an assistant. That continuity changes the quality of advice you receive."
+        "q": "¿Las cabañas son adecuadas para familias y grupos?",
+        "a": "Sí, con capacidad para 5 adultos, cuatro camas, cocina equipada, áreas familiares, cancha deportiva y acceso cómodo, son ideales para familias, parejas o pequeños grupos de amigos."
       },
       {
-        "q": "do you work outside of your primary markets?",
-        "a": "On a selective basis. If a client we know well needs representation in a market we don't cover directly, we'll either extend our involvement or connect them with someone we trust. We don't hand people off blindly."
+        "q": "¿Dónde están ubicados exactamente?",
+        "a": "Nos encontramos en Cabañas Alpinas El Limo, El Limo, Metapán. Puedes abrir nuestra ubicación exacta en Google Maps desde la sección de Contacto o Alojamiento."
       }
     ],
-    "gridLabel": "[ FAQS ]",
-    "gridContact": "have more questions or need additional information"
+    "gridLabel": "[ PREGUNTAS ]",
+    "gridContact": "¿Tienes más dudas o quieres planificar tu visita en grupo?"
   },
   {
     "id": "about",
     "header": {
-      "label": "[ About us ]",
+      "label": "[ GEOPARQUE EL LIMO ]",
       "title": [
-        "a practice,",
-        "not a platform"
+        "naturaleza, historia",
+        "y hospitalidad rural"
       ]
     },
     "vision": {
-      "image": "/assets/site/VsRe3CktSOqm10Cg3qnL6mzAo.webp",
-      "label": "[ VISION & MISSION ]",
-      "title": "our path",
-      "text": "We exist to make residential real estate slow, considered, and intergenerational again.",
+      "image": "/assets/limo/panoramica-principal.jpg",
+      "label": "[ NUESTRA ESENCIA ]",
+      "title": "un proyecto con raíces en Metapán",
+      "text": "Unimos turismo rural responsable, conservación del bosque nebuloso, divulgación geológica, energía limpia y alojamiento acogedor.",
       "cards": [
         {
-          "title": "vision",
-          "text": "To be the residential brokerage that families return to for three generations — the one a daughter calls, twenty years after her mother bought her first home through us."
+          "title": "geoparque y museo",
+          "text": "El museo nació de un proyecto apasionado de los propietarios, inspirado tras un viaje a Israel al descubrir el inmenso valor científico y cultural de los fósiles del Cretácico superior hallados en su propia tierra."
         },
         {
-          "title": "mission",
-          "text": "To represent people who treat their home as a long-term decision — and to give them, every time, a standard of work the industry has spent two decades trying to forget."
+          "title": "turismo rural y ciencia",
+          "text": "Integramos baños de bosque, gastronomía regional, energía solar y monitoreo ambiental junto a la Universidad de El Salvador y AireSV para ofrecer un refugio con calidad de aire excelente."
         }
       ]
     },
     "years": {
-      "label": "[ FOREWORD ]",
-      "text": "Marby was founded in 2009 to represent residential real estate the way it deserves to be, slowly, attentively, and only for as many clients as we can know by name. Seventeen years later, that has not changed. The list has grown. The standard has not.",
+      "label": "[ PILARES DEL PARQUE ]",
+      "text": "Cabañas Alpinas El Limo reúne en un solo destino el descanso en montaña, la exploración geológica de hace más de 150 millones de años y actividades de ecoturismo dentro de la Reserva de la Biosfera Fraternidad Trinacional.",
       "milestones": [
         {
-          "title": "First milestone",
-          "year": "2011",
-          "text": "$100M in aggregate sales. The first hire — Theo Marchetti, a former architect — joins as second advisor."
+          "title": "Cabañas Alpinas",
+          "year": "5 pax",
+          "text": "Cabañas completamente equipadas con cocina, refrigeradora, baño privado y cuatro camas, con fácil acceso para sedán y microbús."
         },
         {
-          "title": "San Francisco",
-          "year": "2014",
-          "text": "Pacific Heights office opens in a restored carriage house. Theo takes the West Coast practice."
+          "title": "Museo Geológico",
+          "year": "150M+",
+          "text": "Exhibición de fósiles del Cretácico superior de más de 150 millones de años que narran la historia prehistórica de Metapán."
         },
         {
-          "title": "London",
-          "year": "2018",
-          "text": "A third office opens in a Notting Hill mews. Imogen Hart leads, after eleven years at an interiors magazine."
+          "title": "Bosque Nebuloso",
+          "year": "7 hrs",
+          "text": "Ascenso guiado de 2 días por el corredor biológico trinacional entre El Salvador, Guatemala y Honduras."
         },
         {
-          "title": "The Journal",
-          "year": "2022",
-          "text": "Marby’s editorial publication launches — market notes, essays, and quarterly letters, written in-house."
+          "title": "Gastronomía y Familia",
+          "year": "100%",
+          "text": "Comedor campestre, área de vinos, repostería artesanal, cancha recreativa y senderos para disfrutar en familia."
         },
         {
-          "title": "Now",
-          "year": "2026",
-          "text": "Seventy advisors. Three cities. $2.4B in aggregate sales. Eighty-four percent of work comes from referral."
+          "title": "Proyecto AireSV",
+          "year": "UES",
+          "text": "Mediciones continuas de calidad del aire en alianza con la Universidad de El Salvador y AireSV, con nivel excelente."
         }
       ]
     },
     "beliefs": {
-      "label": "[ A MANIFESTO ]",
-      "title": "what we believe",
-      "image": "/assets/site/tihXgqIF31rAy6dbBhVsCMnKA.webp",
-      "imageAlt": "A low modern house among dune grasses",
+      "label": "[ EXPERIENCIA INTEGRAL ]",
+      "title": "qué vivirás en El Limo",
+      "image": "/assets/limo/cabana-toma-1.jpg",
+      "imageAlt": "Cabañas Alpinas El Limo entre montañas y bosque",
       "items": [
         {
           "label": "[ 01 ]",
-          "title": "a home is not a transaction",
-          "text": "It is a decade-long decision, and it should be made by people, not by algorithms or alerts. Our job is to slow the decision down, not to speed it up."
+          "title": "historia de 150 millones de años",
+          "text": "Cada exhibición del Museo Geológico de Metapán te transporta a una era del Cretácico superior donde reptiles gigantes y criaturas marinas dominaban el planeta."
         },
         {
           "label": "[ 02 ]",
-          "title": "discretion is a practice, not a favour",
-          "text": "Roughly half of what changes hands at Marby never reaches a public portal. We don’t talk about closings unless asked, and we don’t ask to be quoted in the press."
+          "title": "aventura, gastronomía y descanso",
+          "text": "Combina la adrenalina del rapel en cascadas y caminatas de alta montaña con la calidez de nuestro comedor, área de vinos y senderos con baños de bosque."
         },
         {
           "label": "[ 03 ]",
-          "title": "marketing is the last thing, not the first",
-          "text": "We start with the building. Then the photographs. Then the words. We market least and tend to sell closest to ask — because the work was done before the listing went live."
+          "title": "aire puro respaldado por datos",
+          "text": "Respirar aire de montaña limpio no es solo una sensación: nuestro proyecto con la Universidad de El Salvador y AireSV registra una calidad de aire excelente."
         }
       ]
     }
@@ -452,224 +599,171 @@
   {
     "id": "contact",
     "header": {
-      "label": "[ Contact ]",
-      "title": "get in touch with Marby"
+      "label": "[ CONTACTO Y UBICACIÓN ]",
+      "title": "visita Cabañas Alpinas El Limo"
     },
     "offices": [
       {
         "counter": "/1",
-        "label": "OFFICE [ 01 ]",
-        "city": "New York",
-        "image": "/assets/site/SNFoaRFEV2OUSoyhXGiZgC3hGDI.webp",
-        "imagePhone": "/assets/site/rn8l7GjeUxSbYWi5KAQfXT7Irh4.webp",
-        "text": "A three-floor walk-up above what used to be a tailor's shop. Sixteen years on, the door still opens onto the same quiet street and the kettle is still on.",
+        "label": "GEOPARQUE Y ALOJAMIENTO [ 01 ]",
+        "city": "El Limo, Metapán",
+        "image": "/assets/limo/exterior-cabanas-1.jpg",
+        "text": "Acceso conveniente para vehículos sedán y microbuses. Escríbenos o llámanos para reservar tu cabaña, recorrido por el Museo Geológico, rapel o caminata al Bosque Nebuloso.",
         "address": [
-          "123 Example Street, Floor 3",
-          "Tribeca, New York"
+          "Cabañas Alpinas El Limo, El Limo",
+          "Metapán, Santa Ana, El Salvador"
         ],
         "hours": [
-          "Mon — Fri · 9:00 — 18:00",
-          "Sat by appointment · Sun closed"
+          "Todos los días · 7:00 AM — 7:00 PM",
+          "Ver ubicación en Google Maps"
         ],
-        "phone": "+1 (212) 555 — 0182",
-        "tel": "+12125550182",
-        "email": "ny@example.com"
+        "phone": "+503 7568 3400",
+        "tel": "+50375683400",
+        "email": "geoparquelimo@gmail.com",
+        "mapUrl": "https://maps.app.goo.gl/6P1nP23CWx3Q9qwW6"
       },
       {
         "counter": "/2",
-        "label": "OFFICE [ 02 ]",
-        "city": "London",
-        "image": "/assets/site/bfL7Ao45wBC4ZwjZrjbdi17M3k.webp",
-        "text": "A charming two-story flat nestled above a quaint bookshop. After a decade, the entrance still leads to the same side street, where the aroma of freshly brewed tea fills the air.",
+        "label": "MONITOREO AMBIENTAL [ 02 ]",
+        "city": "Estación AireSV · UES",
+        "image": "/assets/limo/paneles-solares.jpg",
+        "text": "Proyecto en colaboración con la Universidad de El Salvador y AireSV, respaldado por infraestructura sostenible. Consulta las mediciones en tiempo real y comprueba nuestra excelente calidad de aire.",
         "address": [
-          "45 Example Street, 2nd Floor",
-          "Marylebone, London"
+          "Estación: METAPANLIMOHOSTAL",
+          "Acceso vía app AireSV y portal web"
         ],
         "hours": [
-          "Mon — Fri · 9:00 — 18:00",
-          "Sat by appointment · Sun closed"
+          "Monitoreo continuo 24/7",
+          "Calidad del aire: Excelente"
         ],
-        "phone": "+44 20 7946 0958",
-        "tel": "+442079460958",
-        "email": "london@example.com"
-      },
-      {
-        "counter": "/3",
-        "label": "OFFICE [ 03 ]",
-        "city": "San Francisco",
-        "image": "/assets/site/aKHyia7GDbqGBjpIt8DrrX3Ty0.webp",
-        "text": "A restored carriage house set behind a courtyard of Japanese maples. Theo Marchetti opens the door most mornings before the coffee shop next door.",
-        "address": [
-          "210 Example Street",
-          "Pacific Heights, San Francisco"
-        ],
-        "hours": [
-          "Mon — Fri · 9:00 — 18:00",
-          "Sat by appointment · Sun closed"
-        ],
-        "phone": "+1 (415) 555 — 0214",
-        "tel": "+14155550214",
-        "email": "sf@example.com"
+        "phone": "+503 7568 3400",
+        "tel": "+50375683400",
+        "email": "geoparquelimo@gmail.com",
+        "mapUrl": "https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL"
       }
     ],
     "cta": {
-      "label": "Schedule a visit",
-      "href": "/contact"
+      "label": "Llamar para reservar",
+      "href": "tel:+50375683400"
     },
     "labels": {
-      "address": "address",
-      "hours": "HOURS",
-      "phone": "PHONE NUMBER",
-      "email": "Direct email",
-      "image": "Office interior image"
+      "address": "Dirección",
+      "hours": "Horario",
+      "phone": "Teléfono",
+      "email": "Correo directo",
+      "image": "Vista de Cabañas Alpinas El Limo"
     }
   },
   {
     "id": "property",
     "hero": {
-      "title": "property listing",
-      "image": "/assets/site/Eelve4sm9YDSwp7WmV6Lr3Le4.webp"
+      "title": "cabañas y experiencias",
+      "image": "/assets/limo/panoramica-area-familiar.jpg"
     },
-    "empty": "Sorry, no items were found for this query",
+    "empty": "No se encontraron resultados para tu búsqueda",
     "advisor": {
-      "label": "lead advisor",
-      "name": "Julian Okafor",
-      "phone": "+1 (212) 555 — 0182",
-      "email": "julian@example.com",
-      "image": "/assets/site/7ZMFyi4JpzAMhjCiEjpggOiaF4.webp",
-      "imageAlt": "Portrait of a lead advisor in a gray blazer against a warm orange background"
+      "label": "Atención y reservas",
+      "name": "Cabañas Alpinas El Limo",
+      "phone": "+503 7568 3400",
+      "email": "geoparquelimo@gmail.com",
+      "image": "/assets/limo/cabana-exterior-3.jpg",
+      "imageAlt": "Cabañas Alpinas El Limo"
     },
     "quietList": {
-      "label": "off market interest",
-      "text": "Looking for something similar? We hold a quiet list of four pre-war townhouses not currently public.",
+      "label": "Proyecto AireSV & UES",
+      "text": "Consulta las mediciones de nuestra estación ambiental en El Limo con calidad de aire excelente.",
       "cta": {
-        "label": "request quiet list",
-        "href": "/contact"
+        "label": "Ver historial AireSV",
+        "href": "https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL"
       }
     },
-    "faqImageAlt": "Property detail page supporting image",
+    "faqImageAlt": "Senderos y entorno natural de Cabañas Alpinas El Limo",
     "labels": {
-      "crumb": "Property Listing",
-      "all": "all",
-      "search": "Search…",
-      "area": "AREA",
-      "floors": "floors",
-      "bathrooms": "Bathrooms",
-      "bedrooms": "BEDROOMS",
-      "location": "LOCATION",
-      "buildYear": "Build year",
-      "price": "PRICE",
-      "overview": "overview",
-      "highlights": "highlights",
-      "locationTitle": "location",
-      "viewAll": "view all",
+      "crumb": "Experiencias y Alojamiento",
+      "all": "todo",
+      "search": "Buscar…",
+      "area": "CAPACIDAD / DURACIÓN",
+      "floors": "ACCESO",
+      "bathrooms": "SERVICIOS",
+      "bedrooms": "EQUIPAMIENTO",
+      "location": "UBICACIÓN",
+      "buildYear": "HORARIO / MODALIDAD",
+      "price": "RESERVA",
+      "overview": "descripción",
+      "highlights": "destacados",
+      "locationTitle": "ubicación",
+      "viewAll": "ver galería",
       "rooms": {
-        "bedroom": "bedroom",
-        "bathroom": "bathroom",
-        "kitchen": "kitchen",
-        "exterior": "exterior"
+        "bedroom": "interior y descanso",
+        "bathroom": "comodidades y energía",
+        "kitchen": "gastronomía y vinos",
+        "exterior": "entorno y naturaleza"
       }
     }
   },
   {
     "id": "blog",
     "header": {
-      "label": "[ Blog ]",
-      "title": "our newsroom"
+      "label": "[ BITÁCORA EL LIMO ]",
+      "title": "naturaleza, geología y aire puro"
     },
     "categories": [
-      "Buyer's Guide",
-      "Interior & Renovation",
-      "Buying & Selling"
+      "Geoparque y Fósiles",
+      "Naturaleza y Bienestar",
+      "Calidad del Aire"
     ],
-    "empty": "No items",
+    "empty": "Sin artículos disponibles",
     "related": {
-      "label": "[ BLOG ]",
-      "title": "related articles"
+      "label": "[ BITÁCORA ]",
+      "title": "artículos relacionados"
     },
     "crumb": "Blog",
-    "all": "All"
+    "all": "Todos"
   },
   {
     "id": "terms",
-    "label": "[ Last updated: June 19, 2026 ]",
-    "title": "terms & conditions",
+    "label": "[ Actualizado: 2026 ]",
+    "title": "términos y condiciones",
     "sections": [
       {
-        "title": "1.  About Marby",
+        "title": "1. Sobre Cabañas Alpinas El Limo",
         "body": [
-          "Marby is an online platform that allows users to browse luxury property listings and connect with real estate agents. We are not a real estate broker, agent, or party to any transaction between users and agents or property owners."
+          "Cabañas Alpinas El Limo es un destino de turismo rural, alojamiento alpino, gastronomía local y parque geoturístico ubicado en El Limo, Metapán, El Salvador."
         ]
       },
       {
-        "title": "2.  Eligibility",
+        "title": "2. Reservas y Horarios",
         "body": [
-          "You must be at least 18 years old and legally capable of entering into binding contracts to use Marby."
+          "La atención al visitante y la gestión de reservas se realizan en horario de 7:00 AM a 7:00 PM a través del teléfono +503 7568 3400 o del correo geoparquelimo@gmail.com."
         ]
       },
       {
-        "title": "3. Use of the Platform",
+        "title": "3. Uso de Instalaciones y Actividades",
         "body": [
-          "You agree to:"
+          "Al visitar el geoparque, el Museo Geológico o hospedarse en nuestras cabañas, el visitante acepta:"
         ],
         "list": [
-          "Use Marby only for lawful purposes.",
-          "Provide accurate information when contacting agents or creating an account.",
-          "Not misuse, copy, scrape, or interfere with the platform or its content."
+          "Respetar la flora, fauna y formaciones geológicas dentro de los senderos y el corredor biológico.",
+          "Seguir las indicaciones de seguridad de los guías durante actividades opcionales como rapel en cascadas y la caminata al Bosque Nebuloso.",
+          "Cuidar el equipamiento de las cabañas (cocina, refrigeradora, baño privado y mobiliario)."
         ]
       },
       {
-        "title": "4. Listings & Information",
+        "title": "4. Datos Ambientales (AireSV y UES)",
         "body": [
-          "All property listings, images, prices, and descriptions are provided by third parties (agents, agencies, or owners). Marby does not guarantee the accuracy, completeness, or availability of any listing. Always verify details directly with the agent before making decisions."
-        ]
-      },
-      {
-        "title": "5. Connecting with Agents",
-        "body": [
-          "Marby facilitates introductions between users and agents but is not responsible for any communication, agreement, transaction, or dispute that results. Any contract you enter into is solely between you and the agent or seller."
-        ]
-      },
-      {
-        "title": "6. Intellectual Property",
-        "body": [
-          "All content on Marby — including the logo, brand, design, and software — belongs to Marby or its licensors. You may not reproduce, distribute, or use it without written permission"
-        ]
-      },
-      {
-        "title": "7. User Content",
-        "body": [
-          "If you submit reviews, inquiries, or other content, you grant Marby a non-exclusive, royalty-free license to display and use it on the platform."
-        ]
-      },
-      {
-        "title": "8. Disclaimer",
-        "body": [
-          "Marby is provided “as is” without warranties of any kind. We do not guarantee uninterrupted, error-free service or that any property will meet your expectations."
-        ]
-      },
-      {
-        "title": "9. Limitation of Liability",
-        "body": [
-          "To the maximum extent permitted by law, Marby is not liable for any indirect, incidental, or consequential damages arising from your use of the platform, including losses related to property transactions."
-        ]
-      },
-      {
-        "title": "10. Privacy",
-        "body": [
-          "Your use of Marby is also governed by our Privacy Policy, which explains how we collect and use your data."
+          "La información de monitoreo de calidad del aire vinculada al proyecto con la Universidad de El Salvador (UES) y AireSV se consulta directamente en las aplicaciones oficiales de AireSV o en el portal https://airesv.esaapp.com/historial/METAPANLIMOHOSTAL."
         ]
       }
     ]
   },
   {
     "id": "notFound",
-    "title": "oops!",
-    "text": "We couldn't find the page you were looking for.",
+    "title": "¡ups!",
+    "text": "No encontramos la página que estás buscando. Regresa al inicio para explorar Cabañas Alpinas El Limo.",
     "cta": {
-      "label": "go to homepage",
+      "label": "Volver al inicio",
       "href": "/"
     },
-    "image": "/assets/site/I2adpByzj3kukOSA1lTr27x8Jug.webp"
+    "image": "/assets/limo/cabana-exterior-3.jpg"
   }
 ]
