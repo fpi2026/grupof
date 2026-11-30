@@ -3,7 +3,8 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   output: 'static',
-  site: 'https://alpinalimo.com',
+  site: 'https://fpi2026.github.io',
+  base: '/grupof',
   // sitemap-index.xml for search engines; the 404 page is left out.
   integrations: [sitemap({ filter: (page) => !/\/404\/?$/.test(page) })],
   // The stylesheets are small, so they go inside the page instead of blocking the first paint as separate requests.

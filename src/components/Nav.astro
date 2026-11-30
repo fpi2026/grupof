@@ -1,7 +1,7 @@
 ---
 import Btn from './Btn.astro';
 import Icon from './Icon.astro';
-import { site } from '../lib/site';
+import { site, withBase } from '../lib/site';
 
 const s = await site('settings');
 ---
@@ -17,7 +17,7 @@ const s = await site('settings');
         <Icon name="menu" />
       </button>
     </div>
-    <a class="nav__col nav__col--tag" href="/" data-stop>
+    <a class="nav__col nav__col--tag" href={withBase('/')} data-stop>
       <span class="nav__tag t-caption2" data-invert>{s.tagline}</span>
     </a>
     <div class="nav__col nav__col--cta" data-stop>
