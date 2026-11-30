@@ -117,7 +117,7 @@
     },
     "contact": {
       "label": "[ RESERVA ]",
-      "title": "programa esta emocionante aventura",
+      "title": "Programa esta emocionante aventura",
       "text": "Descubre el Geoparque en Cabañas Alpinas El Limo, un museo geológico que ofrece una experiencia inmersiva, alojamiento alpino y gastronomía local en Metapán.",
       "image": "/assets/limo/exterior-cabanas-1.jpg",
       "submit": "Enviar consulta ahora",
@@ -133,7 +133,7 @@
   {
     "id": "home",
     "hero": {
-      "title": "el limo",
+      "title": "El Limo",
       "text": "Cabañas Alpinas El Limo — Geoparque, museo geológico, gastronomía y alojamiento en plena naturaleza en Metapán, Reserva de la Biosfera Fraternidad Trinacional.",
       "video": "",
       "poster": "/assets/limo/exterior-cabanas-1.jpg"
@@ -142,7 +142,7 @@
       "label": "[ ALOJAMIENTO Y GEOPARQUE ]",
       "image": "/assets/limo/cabana2-exterior.jpg",
       "imageAlt": "Vista exterior de Cabañas Alpinas El Limo rodeadas de montaña",
-      "title": "encanto alpino y riqueza natural",
+      "title": "Encanto alpino y riqueza natural",
       "text": "Combina el encanto alpino con todas las comodidades modernas. Con capacidad para 5 adultos, es ideal para familias o pequeños grupos de amigos que deseen desconectarse y disfrutar de la serenidad del entorno. Además, su ubicación permite fácil acceso tanto para vehículos sedán como microbuses, lo que la hace conveniente para cualquier tipo de viajero.",
       "cta": {
         "label": "Ver alojamiento",
@@ -168,12 +168,12 @@
     },
     "services": {
       "label": "[ SERVICIOS ESPECIALES ]",
-      "title": "experiencias en el geoparque",
+      "title": "Experiencias en el geoparque",
       "items": [
         {
           "counter": "/1",
           "label": "Aventura [ 01 ]",
-          "title": "caminata al bosque nebuloso",
+          "title": "Caminata al bosque nebuloso",
           "image": "/assets/limo/exterior-cabanas-3.jpg",
           "text": "Actividad opcional de dos días que incluye un ascenso de 7 horas. Explora un ecosistema mágico envuelto en niebla, hogar de flora y fauna endémica dentro del corredor biológico que conecta Guatemala, Honduras y El Salvador, parte de la Reserva de la Biosfera Fraternidad Trinacional.",
           "button": "Pregunta por las opciones",
@@ -182,7 +182,7 @@
         {
           "counter": "/2",
           "label": "Aventura [ 02 ]",
-          "title": "rapel en cascadas",
+          "title": "Rapel en cascadas",
           "image": "/assets/limo/cascada.jpg",
           "text": "Desciende las imponentes paredes de roca, sintiendo la adrenalina mientras te acercas al agua. Una experiencia guiada pensada para reconectar con las cascadas y paisajes majestuosos de El Limo.",
           "button": "Reservar aventura",
@@ -191,7 +191,7 @@
         {
           "counter": "/3",
           "label": "Cultura y Ciencia [ 03 ]",
-          "title": "visita al museo geológico",
+          "title": "Visita al museo geológico",
           "image": "/assets/limo/area-arqueologica.jpg",
           "text": "Explora la rica historia geológica de Metapán en el museo de Parque Geoturístico El Limo. Admira fósiles que datan de más de 150 millones de años, del Cretácico superior: un proyecto apasionado de los propietarios inspirado en un viaje a Israel al reconocer el valor de los fósiles de su propia tierra.",
           "button": "Explorar museo",
@@ -201,7 +201,7 @@
     },
     "listings": {
       "label": "[ ALOJAMIENTO Y RUTAS ]",
-      "title": "espacios y experiencias",
+      "title": "Espacios y experiencias",
       "cta": {
         "label": "Ver todos",
         "href": "/property"
@@ -210,7 +210,7 @@
     },
     "airQuality": {
       "label": "[ CALIDAD DEL AIRE ]",
-      "title": "aire puro verificado científicamente",
+      "title": "Aire puro verificado científicamente",
       "badge": "Calidad de aire excelente",
       "station": "METAPANLIMOHOSTAL",
       "text": "Cabañas Alpinas El Limo forma parte de un proyecto conjunto de monitoreo ambiental con la Universidad de El Salvador (UES) y AireSV, donde se realizan mediciones continuas que confirman una calidad de aire excelente en nuestro entorno natural de montaña.",
@@ -277,7 +277,7 @@
     },
     "features": {
       "label": "[ COMODIDADES Y ENTORNO ]",
-      "title": "todo pensado para tu estancia",
+      "title": "Todo pensado para tu estancia",
       "text": "Naturaleza, confort moderno, gastronomía regional, energía solar y aventura segura en el corazón de El Limo.",
       "cta": {
         "label": "Reservar estadía",
@@ -286,32 +286,32 @@
       "image": "/assets/limo/area-vinos-2.jpg",
       "items": [
         {
-          "title": "capacidad para 5 adultos",
+          "title": "Capacidad para 5 adultos",
           "number": "[ 01 ]",
           "text": "Ideal para familias, retiros románticos o pequeños grupos de amigos que buscan desconectarse en la serenidad de la montaña."
         },
         {
-          "title": "totalmente equipadas",
+          "title": "Totalmente equipadas",
           "number": "[ 02 ]",
           "text": "Cada cabaña dispone de cocina, refrigeradora, baño privado y cuatro camas con interiores confortables inspirados en el entorno."
         },
         {
-          "title": "fácil acceso vehicular",
+          "title": "Fácil acceso vehicular",
           "number": "[ 03 ]",
           "text": "Ubicación práctica con acceso cómodo tanto para vehículos sedán como para microbuses, a minutos de las atracciones del parque."
         },
         {
-          "title": "baños de bosque y recreación",
+          "title": "Baños de bosque y recreación",
           "number": "[ 04 ]",
           "text": "Senderos de bosque, áreas familiares, cancha deportiva y actividades recreativas para sumergirse en la naturaleza."
         },
         {
-          "title": "gastronomía local y área de vinos",
+          "title": "Gastronomía local y área de vinos",
           "number": "[ 05 ]",
           "text": "Disfruta de comedor campestre, platillos locales, repostería y área de vinos que celebran la riqueza de nuestra región."
         },
         {
-          "title": "energía limpia y aire excelente",
+          "title": "Energía limpia y aire excelente",
           "number": "[ 06 ]",
           "text": "Compromiso ambiental con paneles solares y monitoreo continuo de calidad del aire junto a la Universidad de El Salvador y AireSV."
         }
@@ -322,7 +322,7 @@
     "id": "alojamiento",
     "header": {
       "label": "[ ALOJAMIENTO EN EL LIMO ]",
-      "title": "vive la tranquilidad de la naturaleza",
+      "title": "Vive la tranquilidad de la naturaleza",
       "text": "Vive una experiencia inolvidable en nuestras Cabañas Alpinas, un espacio donde la naturaleza, la comodidad y la autenticidad se encuentran. Ya sea que busques un retiro romántico, una aventura en familia o una escapada con amigos, nuestras cabañas están listas para recibirte y ofrecerte una estancia única.",
       "image": "/assets/limo/cabana-exterior-3.jpg",
       "cta": {
@@ -370,7 +370,7 @@
     ],
     "booking": {
       "label": "[ RESERVA TU ESTANCIA ]",
-      "title": "disfruta una experiencia inmersiva",
+      "title": "Disfruta una experiencia inmersiva",
       "text": "Disfruta de una experiencia inmersiva en nuestro geoparque con alojamiento y gastronomía excepcional.",
       "cta": {
         "label": "Reservar (+503 7568 3400)",
@@ -380,7 +380,7 @@
     },
     "location": {
       "label": "[ UBICACIÓN IDEAL ]",
-      "title": "en el corazón de El Limo, Metapán",
+      "title": "En el corazón de El Limo, Metapán",
       "text": "Nuestras Cabañas Alpinas son el refugio perfecto para quienes buscan una experiencia única de alojamiento en plena naturaleza, sin renunciar a las comodidades modernas.",
       "addressLabel": "Dirección",
       "address": "Cabañas Alpinas El Limo, El Limo",
@@ -396,7 +396,7 @@
   {
     "id": "team",
     "label": "[ GEOPARQUE Y ACTIVIDADES ]",
-    "title": "lo que hace único a El Limo",
+    "title": "Lo que hace único a El Limo",
     "text": "Desde fósiles marinos de hace más de 150 millones de años hasta cabañas alpinas, gastronomía regional, energía solar, cascadas para rapel y aire puro monitoreado con la UES.",
     "image": "/assets/limo/panoramica-area-familiar.jpg",
     "members": [
@@ -461,7 +461,7 @@
   {
     "id": "faq",
     "label": "[ PREGUNTAS FRECUENTES ]",
-    "title": "dudas comunes",
+    "title": "Dudas comunes",
     "text": "Resolvemos tus preguntas sobre nuestras cabañas, rutas por el bosque nebuloso, el museo geológico y el monitoreo de calidad del aire.",
     "cta": {
       "label": "Contáctanos",
@@ -521,22 +521,22 @@
     "header": {
       "label": "[ GEOPARQUE EL LIMO ]",
       "title": [
-        "naturaleza, historia",
+        "Naturaleza, historia",
         "y hospitalidad rural"
       ]
     },
     "vision": {
       "image": "/assets/limo/panoramica-principal.jpg",
       "label": "[ NUESTRA ESENCIA ]",
-      "title": "un proyecto con raíces en Metapán",
+      "title": "Un proyecto con raíces en Metapán",
       "text": "Unimos turismo rural responsable, conservación del bosque nebuloso, divulgación geológica, energía limpia y alojamiento acogedor.",
       "cards": [
         {
-          "title": "geoparque y museo",
+          "title": "Geoparque y museo",
           "text": "El museo nació de un proyecto apasionado de los propietarios, inspirado tras un viaje a Israel al descubrir el inmenso valor científico y cultural de los fósiles del Cretácico superior hallados en su propia tierra."
         },
         {
-          "title": "turismo rural y ciencia",
+          "title": "Turismo rural y ciencia",
           "text": "Integramos baños de bosque, gastronomía regional, energía solar y monitoreo ambiental junto a la Universidad de El Salvador y AireSV para ofrecer un refugio con calidad de aire excelente."
         }
       ]
@@ -574,23 +574,23 @@
     },
     "beliefs": {
       "label": "[ EXPERIENCIA INTEGRAL ]",
-      "title": "qué vivirás en El Limo",
+      "title": "Qué vivirás en El Limo",
       "image": "/assets/limo/cabana-toma-1.jpg",
       "imageAlt": "Cabañas Alpinas El Limo entre montañas y bosque",
       "items": [
         {
           "label": "[ 01 ]",
-          "title": "historia de 150 millones de años",
+          "title": "Historia de 150 millones de años",
           "text": "Cada exhibición del Museo Geológico de Metapán te transporta a una era del Cretácico superior donde reptiles gigantes y criaturas marinas dominaban el planeta."
         },
         {
           "label": "[ 02 ]",
-          "title": "aventura, gastronomía y descanso",
+          "title": "Aventura, gastronomía y descanso",
           "text": "Combina la adrenalina del rapel en cascadas y caminatas de alta montaña con la calidez de nuestro comedor, área de vinos y senderos con baños de bosque."
         },
         {
           "label": "[ 03 ]",
-          "title": "aire puro respaldado por datos",
+          "title": "Aire puro respaldado por datos",
           "text": "Respirar aire de montaña limpio no es solo una sensación: nuestro proyecto con la Universidad de El Salvador y AireSV registra una calidad de aire excelente."
         }
       ]
@@ -600,7 +600,7 @@
     "id": "contact",
     "header": {
       "label": "[ CONTACTO Y UBICACIÓN ]",
-      "title": "visita Cabañas Alpinas El Limo"
+      "title": "Visita Cabañas Alpinas El Limo"
     },
     "offices": [
       {
@@ -657,7 +657,7 @@
   {
     "id": "property",
     "hero": {
-      "title": "cabañas y experiencias",
+      "title": "Cabañas y experiencias",
       "image": "/assets/limo/panoramica-area-familiar.jpg"
     },
     "empty": "No se encontraron resultados para tu búsqueda",
@@ -689,15 +689,15 @@
       "location": "UBICACIÓN",
       "buildYear": "HORARIO / MODALIDAD",
       "price": "RESERVA",
-      "overview": "descripción",
-      "highlights": "destacados",
-      "locationTitle": "ubicación",
+      "overview": "Descripción",
+      "highlights": "Destacados",
+      "locationTitle": "Ubicación",
       "viewAll": "ver galería",
       "rooms": {
-        "bedroom": "interior y descanso",
-        "bathroom": "comodidades y energía",
-        "kitchen": "gastronomía y vinos",
-        "exterior": "entorno y naturaleza"
+        "bedroom": "Interior y descanso",
+        "bathroom": "Comodidades y energía",
+        "kitchen": "Gastronomía y vinos",
+        "exterior": "Entorno y naturaleza"
       }
     }
   },
@@ -705,7 +705,7 @@
     "id": "blog",
     "header": {
       "label": "[ BITÁCORA EL LIMO ]",
-      "title": "naturaleza, geología y aire puro"
+      "title": "Naturaleza, geología y aire puro"
     },
     "categories": [
       "Geoparque y Fósiles",
@@ -715,7 +715,7 @@
     "empty": "Sin artículos disponibles",
     "related": {
       "label": "[ BITÁCORA ]",
-      "title": "artículos relacionados"
+      "title": "Artículos relacionados"
     },
     "crumb": "Blog",
     "all": "Todos"
@@ -723,7 +723,7 @@
   {
     "id": "terms",
     "label": "[ Actualizado: 2026 ]",
-    "title": "términos y condiciones",
+    "title": "Términos y condiciones",
     "sections": [
       {
         "title": "1. Sobre Cabañas Alpinas El Limo",
@@ -758,7 +758,7 @@
   },
   {
     "id": "notFound",
-    "title": "¡ups!",
+    "title": "¡Ups!",
     "text": "No encontramos la página que estás buscando. Regresa al inicio para explorar Cabañas Alpinas El Limo.",
     "cta": {
       "label": "Volver al inicio",
